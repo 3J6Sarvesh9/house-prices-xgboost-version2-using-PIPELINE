@@ -1,0 +1,40 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+.venv/
+venv/
+env/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# VS Code
+
+.vscode/
+
+# Data Files (optional)
+
+# Uncomment if you don't want to upload datasets
+
+# data/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Model Files
+
+*.pkl
+*.joblib
+
+# Logs
+
+*.log
